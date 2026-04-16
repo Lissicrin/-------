@@ -1,0 +1,40 @@
+.header {
+    height: 900px;
+    background-image: url(img/header.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.comix-table {
+    background-color: black;
+    width: 600px;
+    margin: auto;
+    height: 900px;
+
+}
+
+.pic1 {
+    background-image: url(img/pic1.PNG);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
+.pic2 {
+    background-image: url(img/pic2.PNG);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
+.pic3 {
+    background-image: url(img/pic3.PNG);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
